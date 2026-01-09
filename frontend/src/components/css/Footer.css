@@ -1,0 +1,17 @@
+/* Footer.css */
+.footer-custom {
+    background-color: #121212;
+    /* Darker grey for contrast with black body */
+    border-top: 1px solid #333;
+    color: #cccccc;
+}
+
+.footer-custom h5 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+.footer-custom a:hover {
+    color: var(--primary-color) !important;
+    text-decoration: none;
+}

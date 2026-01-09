@@ -1,0 +1,148 @@
+/* Home.css */
+.hero-section {
+    position: relative;
+    height: 500px;
+    background: url('/hero-banner.png') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 3rem;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.8));
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 2rem;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 2rem;
+}
+
+.hero-btn {
+    padding: 0.8rem 2.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.filter-select {
+    background-color: #1a1a1a;
+    color: #fff;
+    border: 1px solid #333;
+}
+
+.category-nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+.category-pill {
+    background: transparent;
+    border: 1px solid #333;
+    color: #fff;
+    padding: 8px 25px;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.category-pill:hover,
+.category-pill.active {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #fff;
+    box-shadow: 0 5px 15px rgba(255, 69, 0, 0.3);
+}
+
+.product-card {
+    background-color: #121212;
+    border: 1px solid #333;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(255, 69, 0, 0.15);
+    /* OrangeRed Shadow */
+    border-color: var(--primary-color);
+}
+
+.product-card .card-img-top {
+    height: 300px;
+    object-fit: cover;
+    border-bottom: 1px solid #333;
+}
+
+.product-card .card-title {
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+.product-card .card-text {
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.product-card .btn-view {
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.product-card .btn-view:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.wish-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.5);
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    padding: 5px 10px;
+    border-radius: 5px;
+    z-index: 10;
+    transition: all 0.2s;
+}
+
+.wish-btn:hover {
+    background: var(--primary-color);
+    transform: scale(1.1);
+}

@@ -1,0 +1,53 @@
+.cart-container {
+    background-color: var(--bg-card);
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.cart-title {
+    color: var(--text-light);
+    border-left: 4px solid var(--primary-color);
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+}
+
+.cart-table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.cart-table thead th {
+    background-color: #1a1a1a !important;
+    border-bottom: 2px solid #333;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+.cart-table tbody td {
+    border-bottom: 1px solid #222;
+}
+
+.qty-btn {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    line-height: 1;
+    border-radius: 5px;
+}
+
+.total-section {
+    border-top: 1px solid #333;
+    padding-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.checkout-btn {
+    padding: 0.8rem 2rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}

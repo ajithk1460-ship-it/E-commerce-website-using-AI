@@ -1,0 +1,64 @@
+/* Contact.css Redesign */
+.contact-page-wrapper {
+    overflow-x: hidden;
+}
+
+.contact-visual {
+    background: url('/contact-bg.png') no-repeat center center;
+    background-size: cover;
+    position: relative;
+}
+
+.visual-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.4));
+    display: flex;
+    align-items: center;
+}
+
+.ls-wide {
+    letter-spacing: 2px;
+}
+
+.custom-input {
+    background-color: transparent !important;
+    border: none !important;
+    border-bottom: 2px solid #333 !important;
+    border-radius: 0 !important;
+    color: white !important;
+    padding: 12px 0 !important;
+    font-size: 1.1rem;
+    transition: all 0.3s ease !important;
+}
+
+.custom-input:focus {
+    border-bottom-color: var(--primary-color) !important;
+    box-shadow: none !important;
+}
+
+.custom-input::placeholder {
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.contact-submit {
+    border-radius: 0 !important;
+    letter-spacing: 2px;
+    font-size: 1rem;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.contact-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(255, 69, 0, 0.3);
+}
+
+@media (max-width: 991px) {
+    .contact-form-container {
+        padding: 40px 20px !important;
+    }
+}

@@ -1,0 +1,17 @@
+/* AdminDashboard.css */
+.admin-dash .stat-card {
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.admin-dash .stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.admin-dash .h3 {
+    color: var(--primary-color);
+}
+
+.recent-activity {
+    min-height: 200px;
+}

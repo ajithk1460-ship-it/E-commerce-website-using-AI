@@ -1,0 +1,38 @@
+.wishlist-container {
+    background-color: var(--bg-card);
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 2.5rem;
+}
+
+.wishlist-title {
+    color: var(--text-light);
+    border-left: 4px solid var(--primary-color);
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+}
+
+.wishlist-card {
+    transition: transform 0.2s;
+    height: 100%;
+}
+
+.wishlist-card:hover {
+    transform: translateY(-5px);
+}
+
+.btn-remove-wish {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.5);
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    z-index: 2;
+}
+
+.btn-remove-wish:hover {
+    background: var(--primary-color);
+}

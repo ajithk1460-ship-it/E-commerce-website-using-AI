@@ -1,0 +1,63 @@
+/* Header.css */
+.navbar-custom {
+    background-color: #000000 !important;
+    /* Pure Black */
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: var(--primary-color) !important;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: #ffffff !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+.search-form {
+    width: 40%;
+}
+
+.search-input {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333 !important;
+    color: white !important;
+    border-radius: 20px !important;
+    padding-left: 1rem !important;
+}
+
+.search-input:focus {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 0 0.2rem rgba(255, 69, 0, 0.25) !important;
+}
+
+.heart-icon {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+}
+
+.wishlist-icon:hover .heart-icon {
+    transform: scale(1.2);
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+.badge-notification {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    font-size: 0.65rem;
+    padding: 0.35em 0.5em;
+    background-color: var(--primary-color) !important;
+    border: 2px solid #000;
+}
+
+.nav-link.active {
+    color: var(--primary-color) !important;
+}
